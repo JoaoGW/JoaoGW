@@ -13,8 +13,8 @@
 - Pós-graduando em *Arquitetura de Software* pela *FIAP*
 - MBA em *Engenharia de Software* pela *USP*
 - Engenheiro de Software focado na construção de aplicações escaláveis, sustentáveis e de alto impacto
-- Grande interesse em **Desenvolvimento Full Stack**, com foco em soluções Web e Mobile modernas
-- Atualmente aprofundando conhecimentos em **Docker**, **MongoDB**, **AWS** e **PostgreSQL**
+- Focado em **Desenvolvimento Full Stack**, principalmente nas soluções Web e Mobile modernas
+- Especialista em **Desenvolvimento Web**, **Desenvolvimento Mobile**, **TypeScript / JavaScript**, **AWS**, **MongoDB** e **Engenharia de Software**
 - 🇧🇷🇵🇹 Brasileiro e também português (dupla cidadania)
 
 ---
