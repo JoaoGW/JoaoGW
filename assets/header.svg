@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="100" viewBox="0 0 1200 100" role="img" aria-labelledby="title">
+  <title id="title">Hello!</title>
+  <defs>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+  </defs>
+  <path fill="url(#wave)" opacity="0.25" d="M0 0H1200V78C1000 120 800 42 600 78S200 115 0 78Z" />
+  <path fill="url(#wave)" opacity="0.5" d="M0 0H1200V68C1000 105 800 40 600 68S200 100 0 68Z" />
+  <path fill="url(#wave)" d="M0 0H1200V56C1000 88 800 38 600 56S200 92 0 56Z" />
+  <text x="600" y="43" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700">Hello!</text>
+</svg>
